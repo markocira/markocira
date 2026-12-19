@@ -8,7 +8,7 @@ I document my journey, build in public, and am currently open to internship and 
 
 - 🏗️ **Vanilla JS Capstones:** Building complex, data-driven applications from scratch.
 - 🧠 **Learning:** Asynchronous JavaScript, APIs (Fetch/Await), and modern state management.
-- 🎯 **Next Up:** Transitioning into modern frameworks (Vue.js).
+- 🎯 **Next Up:** Transitioning into modern frameworks (React.js).
 
 ### 🛠️ Tech Stack
 
@@ -27,6 +27,7 @@ I document my journey, build in public, and am currently open to internship and 
 I am always open to collaborating on open-source projects, discussing code, or talking about new opportunities.
 
 - 💼 **LinkedIn:** [Mark Ocira](https://www.linkedin.com/in/mark-ocira-820b25440)
+
 - 📫 **Email:** markocira42@gmail.com
 
 ---
