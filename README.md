@@ -13,7 +13,7 @@ I document my journey, build in public, and am currently open to internship and 
 ### 🛠️ Tech Stack
 
 - **Languages:** JavaScript (ES6+), HTML5, CSS3
-- **Tools & Environments:** Git, GitHub, Linux (Mint), VS Code
+- **Tools & Environments:** Git, GitHub, Linux (Mint), VS Code, Zeal, Vite
 - **Design:** Responsive Design, CSS Grid, Flexbox, Fluid Typography
 
 ### 🌟 Featured Projects
