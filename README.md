@@ -24,13 +24,13 @@ I document my journey, build in public, and am currently open to internship and 
 
 ### 🌟 Featured Projects
 
-- **[Weather App](https://markocira.github.io/weather-app/):** Keyless weather app using the Open-Meteo API — city geocoding → forecast pipeline, WMO weather-code translation, search memory via `localStorage`, honest error states, mobile-first responsive card layout. No API key required.
+- **[Weather App](https://markocira/weather-app/):** Keyless weather app using the Open-Meteo API — city geocoding → forecast pipeline, WMO weather-code translation, search memory via `localStorage`, honest error states, mobile-first responsive card layout. No API key required.
 
-- **[To-Do App](https://github.com/markocira/to-do-app):** A fully functional CRUD application with LocalStorage persistence, dynamic DOM rendering, and custom SVG icons.
+- **[To-Do App](https://github.com/markocira/to-do-app/):** A fully functional CRUD application with LocalStorage persistence, dynamic DOM rendering, and custom SVG icons.
 
-- **[The DevLog](https://github.com/markocira/elevvo-blog):** A dynamic blog homepage featuring category filtering, deep multi-property search, and data-driven rendering.
+- **[The DevLog](https://github.com/markocira/elevvo-blog/):** A dynamic blog homepage featuring category filtering, deep multi-property search, and data-driven rendering.
 
-- **[TaskFlow Landing Page](https://github.com/markocira/elevvo-taskflow):** A fully responsive SaaS landing page built with CSS Grid, Flexbox, and scroll animations.
+- **[TaskFlow Landing Page](https://github.com/markocira/elevvo-taskflow/):** A fully responsive SaaS landing page built with CSS Grid, Flexbox, and scroll animations.
 
 ### 🤝 Let's Connect
 
