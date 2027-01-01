@@ -44,11 +44,11 @@ I am always open to collaborating on open-source projects, discussing code, or t
 
 ### 🏆 Certifications & Achievements
 
-**Frontend Web Development Internship** | _Elevvo Pathways_ (Completed Nov 2026)
+**Front-End Web Development Internship** | _Elevvo Pathways_ (Completed Nov 2026)
 
 - Successfully completed a 1-month rigorous, project-based internship focused on Vanilla JavaScript.
 
 - Built and deployed 4 industry-aligned projects, including a dynamic blog and a responsive SaaS landing page.
 
-[![Elevvo Certificate](./images/Mark_Ocira.png)](https://github.com/markocira/certificates/Mark_Ocira.pdf)
+[![Elevvo Certificate](./images/Mark_Ocira.png)](https://github.com/markocira/certificates/)
 _(Click the image to view the official PDF)_
