@@ -18,7 +18,7 @@ I document my journey, build in public, and am currently open to internship and 
 
 - **APIs & Data:** Fetch API, `async/await`, ES Modules, `localStorage`, JSON
 
-- **Tools & Environments:** Git, GitHub, Linux (Mint), VS Code, Zeal, Vite, pnpm
+- **Tools & Environments:** Git, GitHub, Linux (Mint), VS Code, MDN Docs, Vite, pnpm
 
 - **Design:** Responsive Design, CSS Grid, Flexbox, Fluid Typography
 
@@ -50,5 +50,5 @@ I am always open to collaborating on open-source projects, discussing code, or t
 
 - Built and deployed 4 industry-aligned projects, including a dynamic blog and a responsive SaaS landing page.
 
-[![Elevvo Certificate](./images/Mark_Ocira.png)](https://github.com/markocira/certificates/)
+[![Elevvo Certificate](./images/Mark_Ocira.png)](https://github.com/markocira/certificates/Mark_Ocira.pdf)
 _(Click the image to view the official PDF)_
